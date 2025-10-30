@@ -1,0 +1,17 @@
+[package]
+name = "benchmark_pure_revm"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[[bin]]
+name = "benchmark"
+path = "src/main.rs"
+
+[dependencies]
+# revm = { path="../../revm/crates/revm"}
+# revmc = {path="/Users/wangtao/git_repo/reth-bsc-task/revmc/crates/revmc"}
+revm = { version = "27.0.2"}
+toml = "0.8"
+serde = { version = "1.0", features = ["derive"] }
